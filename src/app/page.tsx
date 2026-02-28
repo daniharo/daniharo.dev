@@ -16,7 +16,7 @@ export default function Home() {
       <section className="flex flex-col">
         <span className="mb-3 text-5xl font-semibold">I&apos;m Dani.</span>
         <span>Full-stack dev.</span>
-        <span>Creating awesome experiences at Appfluence.</span>
+        <span>Creating awesome experiences at Celtiberian.</span>
       </section>
       <section className="mt-8 flex justify-center gap-4 md:flex-1">
         <SocialButton href="https://github.com/daniharo/">
